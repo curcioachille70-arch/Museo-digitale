@@ -1,0 +1,1070 @@
+@import url('https://fonts.googleapis.com/css2?family=Antic&family=Macondo+Swash+Caps&display=swap');
+
+body {
+    background-color: #187AF1;
+    color: #e6e2d3;
+  
+
+}
+
+#main-supremo{
+  width: 100%;
+   max-width: 1200px;
+    margin: auto;
+    padding: auto;
+    gap: 20px;
+    display: block;
+    background-position: center;
+    margin-bottom: 5%;
+    padding-bottom: 5%;
+    display: block;
+    overflow: visible;
+     box-sizing: border-box;
+     justify-content: flex-start;
+
+
+ 
+}
+
+.main-logo{
+ /* LOGO GENERALE */
+ 
+    width: 140px;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px auto;
+    filter: drop-shadow(0 0 6px rgba(0,0,0,0.3));
+    
+}
+
+/* VERSIONE DESKTOP */
+@media screen and (min-width: 769px) {
+    .main-logo {
+        width: 150px;
+    }
+}
+
+/* VERSIONE TABLET */
+@media screen and (max-width: 768px) {
+    .main-logo {
+        width: 120px;
+        margin-bottom: 15px;
+    }
+
+    .menu-container {
+        width: 100%;
+        position: relative;
+        left: 0;
+        top: 0;
+        text-align: center;
+    }
+}
+
+/* VERSIONE MOBILE */
+@media screen and (max-width: 480px) {
+    .main-logo {
+        width: 100px;
+        margin-bottom: 12px;
+    }
+
+    .menu-container {
+        padding-top: 10px;
+    }
+}
+
+
+
+body.dark-mode .main-logo {
+    filter: brightness(1.2);
+}
+
+body.light-mode .main-logo {
+    filter: brightness(0.9);
+}
+
+
+   
+/* Contenitore del menù */
+.menu-container {
+    width: 280px;
+    margin: 20px auto;
+    text-align: center;
+    position: relative;
+    
+}
+
+/* Bottone apri/chiudi */
+.menu-toggle {
+    width: 100%;
+    padding: 12px;
+    background: #0d2a63; /* blu profondo */
+    color: #e6e2d3;      /* beige chiaro */
+    border: 2px solid #187AF1; /* blu acceso */
+    border-radius: 10px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.menu-toggle:hover {
+    background: #187AF1; /* blu acceso */
+    color: #e6e2d3;
+}
+
+/* Menù nascosto inizialmente */
+.menu-epico {
+    display: none;
+    background: #0d2a63; /* blu profondo */
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 10px;
+    border: 2px solid #187AF1;
+}
+
+/* Lista */
+.menu-epico ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Spaziatura voci */
+.menu-epico li {
+    margin: 12px 0;
+}
+
+/* Link */
+.menu-epico a {
+    display: block;
+    padding: 10px;
+    background: rgba(230, 226, 211, 0.1); /* beige chiaro trasparente */
+    border-radius: 8px;
+    color: #e6e2d3; /* beige chiaro */
+    text-decoration: none;
+    font-size: 1.05rem;
+    transition: 0.3s ease;
+    border: 1px solid rgba(230, 226, 211, 0.2);
+}
+
+/* Hover */
+.menu-epico a:hover {
+    background: #187AF1; /* blu acceso */
+    color: #e6e2d3;
+    transform: translateX(6px);
+    box-shadow: 0 0 10px rgba(24, 122, 241, 0.5);
+}
+
+
+
+     
+
+ 
+
+#main-h1{
+    font-family: "Macondo Swash Caps", cursive;
+    text-align: center;
+    align-items: center;
+    font-size: 50px;
+    color: #e6e2d3;
+    background-color:#0d2a63 ;
+    box-shadow: 2px 3px 2px 3px #e6e2d3;
+    text-shadow: 2px 3px 2px #0d2a63 ;
+    background-image: url(https://images.lonelyplanetitalia.it/uploads/atene-3?q=80&p=slider&s=78cab9ff2472f673da27b05f5bc84d0c);
+    width: 1500px;
+    width: 100%;
+    height: 80vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin:5px 3px 2px 0px;
+    padding:5px 3px 2px 0px;
+    display: inline-block;
+    
+}
+
+#main-h2{
+  font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;
+
+}
+
+#filosofia{
+  font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;
+ 
+}
+
+#nascita-della-democrazia{
+font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;  
+}
+
+#Pericle{
+  font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;  
+}
+
+#Cultura-Ateniese{
+  font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;    
+}
+
+#scultura-classica{
+ font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;    
+} 
+
+#il-teatro{
+ font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;    
+}
+
+#vita-quotidiana{
+ font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;   
+}
+
+#guerre-di-Atene{
+ font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;    
+}
+
+#guerra-del-Peloponneso{
+ font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;   
+}
+
+#la-battaglia-di-Corinto{
+  font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;   
+}
+
+#eroi-della-battaglia-di-Corinto{
+ font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;   
+}
+
+#egemonia-tebana{
+  font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;   
+}
+
+#Cheronea{
+ font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;    
+}
+
+#Eurimedonte{
+font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;      
+}
+
+#Samo{
+ font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;   
+}
+
+#oggi{
+   font-family:"Macondo Swash Caps", cursive;
+ font-size: 35px;
+ font-weight: 20px;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+ background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+display: block;   
+}
+
+
+
+
+#main-h3{
+  font-family:"Macondo Swash Caps", cursive;
+ font-size: 30px;
+ font-weight: 15px;
+font-display: block;
+ color: #e6e2d3;
+ background-color:#0d2a63 ;
+  background-image: linear-gradient(to top right, #0d2a63, #187AF1,#e6e2d3) ;
+ box-shadow: 1px 2px 2px 1px #e6e2d3;
+ text-shadow: 2px 3px 2px #0d2a63 ;
+ text-align: center; 
+align-items: center;
+background-position: center; 
+float: bottom;
+display: block;
+
+}
+
+#main-h4{
+   font-family:"Antic", sans-serif ;
+   font-size: 25px;
+    color: #0d2a63;
+     text-align: center; 
+    align-items: center;
+     background-color:#e6e2d3 ;
+     background-image: linear-gradient(to top right,#187AF1,#e6e2d3,#187AF1);
+      box-shadow: 1px 2px 2px 1px  #0d2a63;
+ text-shadow: 2px 3px 2px #e6e2d3 ;
+border-radius: 10px; 
+border: 5px solid  #e6e2d3 ;
+
+
+
+
+
+
+}
+
+.main-p{
+    text-align: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+    font-family:"Antic", sans-serif ;
+    color: #e6e2d3;
+    text-shadow: 2px 3px 2px #0d2a63;
+    font-style: initial;
+    padding-bottom: 40px;
+    margin-bottom: 40px;
+    margin-top: 40px;
+    line-height:1.6em;
+    display: block;
+  
+}
+
+.main-p2{
+   text-align: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: 30px;
+    font-family:"Antic", sans-serif ;
+    color: #0d2a63;
+    background-color: #e6e2d3;
+    background-image: linear-gradient(to top right,#187AF1,#e6e2d3 ) ;
+     box-shadow: 2px 3px 3px 2px #0d2a63;
+    text-shadow: 1px 1px 1px #187AF1;
+    font-style: initial;
+    margin-bottom: 40px ;
+    padding-bottom: 40px;
+    margin-top: 40px;
+    display: block;
+ line-height:1.6em;
+   
+}
+
+.main-ul{
+   text-align: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: bold;
+    font-family:"Antic", sans-serif ;
+    color: #e6e2d3;
+    text-shadow: 2px 3px 2px #0d2a63;
+    padding: 5px 2px 5px 2px;
+     padding-bottom: 10px;
+    margin-bottom: 10px;
+    margin-top: 10px; 
+    padding-top: 10px;
+}
+
+.strong{
+    color: #0d2a63;
+    text-shadow:none;
+  font-style: inherit;
+    
+}
+
+.main-img{
+     width:100%;
+    background-repeat: no-repeat;
+    min-width: 250px;
+    max-width:350px ;
+    height: auto;
+    background-position: center;
+    text-align: center;
+    justify-content: space-around;
+    flex-direction: column;
+    justify-self: center;
+    background-size: cover;
+    top: 50%;
+   display: block;
+   box-shadow: 0px 5px 10px 10px  #0d2a63;
+     margin-bottom:  20px;
+     margin-top: 20px;
+}
+
+.main-img2{
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    justify-content: space-around;
+    flex-direction: column;
+    justify-self: center;
+    background-size: cover;
+    top: 50%;
+   display: block;
+   box-shadow: 0px 5px 10px 10px  #0d2a63;
+    min-width: 450px;
+    max-width:550px ;
+    height: auto;
+     margin-bottom:  20px;
+     margin-top: 20px;
+
+}
+
+.main-img3{
+   width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    justify-content: space-around;
+    flex-direction: column;
+    justify-self: center;
+    background-size: cover;
+    top: 50%;
+   display: block;
+   box-shadow: 0px 5px 10px 10px  #0d2a63;
+    min-width: 350px;
+    max-width:450px ;
+    height: auto;
+     margin-bottom:  20px;
+     margin-top: 20px;   
+}
+
+.main-video{
+   height: 450px;
+   width: 950px;
+     width: 100%;
+    background-position: center;
+    align-items: center;
+    justify-self: center;
+    float: center;
+    display: block;
+    justify-content: space-around;
+     min-width: 450px;
+    max-width:1000px ;
+     box-shadow: 2px 5px 3px 4px  #0d2a63;
+     padding: 2px 3px 2px 3px;
+     margin: 2px 3px 2px 3px;
+     margin-bottom:  5px;
+     margin-top: 5px;
+ border-radius: 5px;
+ border-color: #0d2a63;
+
+}
+
+.film{
+    color: #187AF1;
+    background-color: #e6e2d3;
+    font-weight: bold;
+    text-decoration: underline;
+    bottom: 5px;
+    padding: 5px 10px;
+    padding-top: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    margin-left: 10px;
+    padding-left: 10px;
+    border-bottom: #0d2a63;
+     border-radius: 5px;
+     margin-bottom: 5px;
+     font-weight: bold;
+     position: relative;
+     transition: 0.4s;
+    display: inline-flex;
+    justify-content: space-between;
+   
+
+}
+
+.film:hover{
+      text-decoration: underline;
+    color: #0d2a63 ;
+     transform: scale(1.1);
+}
+
+/* FOOTER ULTRA-MINIMAL */
+.main-footer {
+    background-color: #0d2a63;
+    color: #e6e2d3;
+    text-align: center;
+    padding: 10px 5px;   /* minimo indispensabile */
+    font-family: "Cinzel", serif;
+    font-size: 13px;
+    border-top: 1px solid #e6e2d3;
+    margin-top: 20px;
+    width: 100%;
+    box-sizing: border-box;
+overflow-x: hidden;
+
+}
+
+.main-footer p {
+    margin: 3px 0;
+    position: flex;
+    box-sizing: border-box;
+overflow-x: visible;
+
+}
+
+/* RESPONSIVE – resta minimal anche su desktop */
+@media (min-width: 768px) {
+    .main-footer {
+        padding: 12px 5px;
+        margin-top: 25px;
+    }
+
+    .main-footer p {
+        font-size: 14px;
+    }
+}
+
+
+
+ html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+
+  #main-h1 {
+    font-size: 32px;
+    height: 50vh;
+    text-shadow: 1px 2px 2px #0d2a63;
+    padding: 10px;
+  }
+
+  #main-h2 {
+    font-size: 28px;
+  }
+
+  #filosofia{
+    font-size: 28px;
+  }
+
+#nascita-della-democrazia{
+  font-size: 28px;
+}
+
+#Pericle{
+  font-size: 28px;
+}
+
+#Cultura-Ateniese{
+  font-size: 28px;
+}
+
+#scultura-classica{
+  font-size: 28px;
+}
+
+#il-teatro{
+  font-size: 28px;
+}
+
+#vita-quotidiana{
+  font-size: 28px;
+}
+
+#guerre-di-Atene{
+  font-size: 28px;
+}
+
+#guerra-del-Peloponneso{
+  font-size: 28px;
+}
+
+#la-battaglia-di-Corinto{
+  font-size: 28px;
+}
+
+#eroi-della-battaglia-di-Corinto{
+  font-size: 28px;
+}
+
+#egemonia-tebana{
+  font-size: 28px;
+}
+
+#Cheronea{
+  font-size: 28px;
+}
+
+#Eurimedonte{
+  font-size: 28px;
+}
+
+#Samo{
+  font-size: 28px;
+}
+
+#oggi{
+  font-size: 28px;
+}
+
+  #main-h3 {
+    font-size: 24px;
+  }
+
+  #main-h4 {
+    font-size: 20px;
+    padding: 10px;
+  }
+
+  .main-p {
+    font-size: 18px;
+    padding: 10px;
+  }
+
+  .main-p2 {
+    font-size: 18px;
+    padding: 10px;
+  }
+
+  .main-ul {
+    font-size: 16px;
+  }
+
+  .main-img,
+  .main-img2,
+  .main-img3 {
+    max-width: 90%;
+    min-width: unset;
+    box-shadow: 0px 3px 6px 6px #0d2a63;
+  }
+
+  .main-video {
+    max-width: 90%;
+    min-width: unset;
+   
+  }
+}
+
+.main-p,.main-p2{
+   font-size: 1.4rem;
+        text-align: center;
+        display: block;
+        margin: 2px auto;
+        padding: 2px;
+        
+    }
+
+
+
+@media (max-width: 480px) {
+
+  #main-h1 {
+    width: 95%;
+    font-size: 26px;
+    
+  }
+
+  #main-h2 {
+    font-size: 22px;
+  }
+
+  
+  #filosofia{
+    font-size: 22px;
+  }
+
+#nascita-della-democrazia{
+  font-size: 22px;
+}
+
+#Pericle{
+  font-size: 22px;
+}
+
+#Cultura-Ateniese{
+  font-size: 22px;
+}
+
+#scultura-classica{
+  font-size: 22px;
+}
+
+#il-teatro{
+  font-size: 22px;
+}
+
+#vita-quotidiana{
+  font-size: 22px;
+}
+
+#guerre-di-Atene{
+  font-size: 22px;
+}
+
+#guerra-del-Peloponneso{
+  font-size: 22px;
+}
+
+#la-battaglia-di-Corinto{
+  font-size: 22px;
+}
+
+#eroi-della-battaglia-di-Corinto{
+  font-size: 22px;
+}
+
+#egemonia-tebana{
+  font-size: 22px;
+}
+
+#Cheronea{
+  font-size: 22px;
+}
+
+#Eurimedonte{
+  font-size: 22px;
+}
+
+#Samo{
+  font-size: 22px;
+}
+
+#oggi{
+  font-size: 22px;
+}
+
+  #main-h3 {
+    font-size: 20px;
+  }
+
+  #main-h4 {
+    font-size: 18px;
+  }
+
+  .main-p {
+    font-size: 16px;
+     font-size: 1.2rem;
+        text-align: center;
+        display: block;
+        margin: 2px auto;
+        padding: 2px;
+       
+    }
+  }
+
+  .main-p2 {
+    font-size: 14px;
+   
+  }
+
+  .main-ul {
+    font-size: 14px;
+  
+  }
+
+  .main-video {
+    max-width: 90%;
+     min-width: unset;
+   
+  }
+
+  .film {
+    font-size: 14px;
+    padding: 5px;
+  }
+
+ 
+
+
+@media (max-width: 1024px) {
+
+  #main-h1 {
+    width: 95%;
+    min-width: unset;
+    font-size: 40px;
+    height: 60vh;
+    background-position: center;
+  }
+
+  .main-video {
+    width: 90%;
+    min-width: unset;
+   
+ 
+  }
+             
+  .main-img2{
+  max-width: 80%;
+  min-width: unset;
+ 
+
+
+  }
+
+  .main-img{
+    max-width: 80%;
+    min-width: unset;
+   
+    
+  }
+
+  .main-img3{
+   max-width: 70%;
+   min-width: unset;
+  
+  
+   
+  }
+
+
+}
+
+/* ===========================
+   VERSIONE RESPONSIVE
+   =========================== */
+
+@media screen and (max-width: 768px) {
+
+    /* Contenitore più largo e centrato */
+    .menu-container {
+        width: 85%;
+        margin: 10px auto;
+      }
+
+        
+ html {
+    scroll-behavior: smooth;
+}
+
+
+
+
+    /* Bottone più grande e leggibile */
+    .menu-toggle {
+        font-size: 1.1rem;
+        padding: 14px;
+    }
+
+    /* Menù aperto più morbido */
+    .menu-epico {
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    /* Link più grandi e comodi */
+    .menu-epico a {
+        font-size: 1rem;
+        padding: 12px;
+    }
+}
+
+/* Versione per schermi molto piccoli (smartphone piccoli) */
+@media screen and (max-width: 480px) {
+
+    .menu-container {
+        width: 95%;
+        margin: 0;
+        padding: 10px;
+    }
+
+    .menu-toggle {
+        font-size: 1rem;
+        padding: 12px;
+        border-radius: 8px;
+    }
+
+    .menu-epico {
+        border-radius: 0 0 10px 10px;
+        padding: 12px;
+    }
+
+    .menu-epico a {
+        font-size: 0.95rem;
+        padding: 10px;
+    }
+}
+   
+
+
+
+
+
